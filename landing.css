@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=ADLaM%20Display:wght@400&display=swap');
+*{
+    font-family: 'roboto', sans-serif;
+    font-weight: 100px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.logo-con{
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    height: 50px;
+    top: 0;
+    align-items: center;
+    background-color:  #1F2937;
+    /* background-color: rebeccapurple; */
+    
+}
+
+.header-logo{
+    width: 50%;
+    height: 50px;
+    display: flex;
+    color: #f9faf8;
+    margin-left: 200px;
+    font-size: 24px;
+    align-items: center;
+}
+
+.nav-sections{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.navs{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    list-style: none;
+
+}
+
+.navs a{
+    text-decoration: none;
+    color: #E5E7EB;
+
+}
+
+.main{
+    margin-top: 50px;
+    height: 60vh;
+    background-color:  #1F2937;
+    display: flex;
+    color: white;
+    width: 100%;
+    justify-content: space-around;
+    
+}
+.mainsect1{
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    /* background-color: orangered; */
+
+   
+}
+ .website{
+    width: 78.9%;
+    display: flex;
+    /* justify-self: center; */
+    align-self: flex-end;
+    padding-right: 200px;
+    font-size: 48px;
+    margin-left: 70px;
+    color: #F9FAF8;
+    font-weight: 900;
+    /* background-color: orange; */
+    }
+
+.website-text{
+    width: 78.9%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    align-self: flex-end;
+    /* background-color: blue; */
+    color: #E5E7EB;
+    font-size: 18PX;
+
+}
+
+#signup{
+    width: 100px;
+    margin-left: 198px;
+    background-color: #3882F6;
+    padding: 5px;
+    border-radius: 5px;
+}
+.mainsect2{
+    display: flex;
+    width: 50%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+.sect2{
+    width: 60%;
+    height: 45%;
+    background-color:rgba(0, 0, 0, 0) ;
+    margin-left: 50px;
+    background-image: url(https://media.istockphoto.com/id/1346304276/vector/vector-illustration-of-discount-coupon.jpg?s=612x612&w=0&k=20&c=ZLgWAEM1DtcrygkG9NnxYATYA0tuJyxUFH9hooZDMCw=);
+    background-size: 100% 100%;
+    background-blend-mode: darken;
+}
+
+.random-info{
+    height: 60vh;
+    /* background-color: gray; */
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: space-around;
+    align-items: center;
+}
+.info-header{
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    margin-top: 50px;
+}
+
+.img-container{
+    display: flex;
+    flex-direction: row;
+    height: 500px;
+    gap: 50px;
+}
+.info{
+    width: 200px;
+    height: 300px;
+    font-size: 15px;
+    color: #929396;
+    display:flex;
+    flex-direction: column;
+    /* background-color: red; */
+    /* justify-content: center; */
+    text-align: center;
+}
+.img{
+    /* flex:1; */
+    width: 200px;
+    height: 200px;
+    border: 3px solid #0cabef;
+    border-radius: 1rem;
+    object-fit: fill;
+    
+  
+}
+
+.thunder{
+    height: 40vh;
+    background-color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.got{
+    width: 50%;
+    height: 50%;
+    color: #868789;
+    font-size: 36PX;
+    font-weight: 300;
+}
+
+.thor{
+    color: #1F2937;
+    float: right;
+}
+
+.footer{
+    height: 30vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.action{
+    height: 50%;
+    width: 65%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    color: white;
+    background-color: #609af7;
+
+}
+.call{
+    font-size: 18px;
+}
+ .sign{
+    width: 200px;
+    height: 40px;
+    color: white;
+    background-color: #609af7;
+    border: 2px solid white;
+    border-radius: 10px;
+ }
